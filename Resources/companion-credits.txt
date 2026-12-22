@@ -1,0 +1,813 @@
+Pocket artwork credits
+Sprite sheets and artist credits from CanvasWall
+Source: https://github.com/PMDCollab/SpriteCollab
+Revision: 9188edfeea6d651a226e4b1f44b66c31c0dbe892
+
+Pokémon belongs to Nintendo, Creatures, GAME FREAK and respective owners. Original game sprites are credited to CHUNSOFT. Community artwork is used under the repository non-commercial attribution policy and applicable CC BY-NC 4.0 terms. No commercial clearance or endorsement is implied.
+
+Pocket repacks the Walk, Idle and Sleep frames from CanvasWall into one sheet per Pokémon. The original frame timings and artist credits are preserved below.
+
+Bulbasaur (#1) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0001
+
+Ivysaur (#2) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0002
+
+Venusaur (#3) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0003
+
+Charmander (#4) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0004
+
+Charmeleon (#5) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0005
+
+Charizard (#6) — CHUNSOFT, Emboarger
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0006
+
+Squirtle (#7) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0007
+
+Wartortle (#8) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0008
+
+Blastoise (#9) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0009
+
+Pikachu (#25) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0025
+
+Raichu (#26) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0026
+
+Vulpix (#37) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0037
+
+Ninetales (#38) — CHUNSOFT, baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0038
+
+Meowth (#52) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0052
+
+Psyduck (#54) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0054
+
+Growlithe (#58) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0058
+
+Arcanine (#59) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0059
+
+Gastly (#92) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0092
+
+Haunter (#93) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0093
+
+Gengar (#94) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0094
+
+Cubone (#104) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0104
+
+Magikarp (#129) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0129
+
+Gyarados (#130) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0130
+
+Lapras (#131) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0131
+
+Ditto (#132) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0132
+
+Eevee (#133) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0133
+
+Vaporeon (#134) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0134
+
+Jolteon (#135) — CHUNSOFT, dmDash
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0135
+
+Flareon (#136) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0136
+
+Snorlax (#143) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0143
+
+Articuno (#144) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0144
+
+Zapdos (#145) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0145
+
+Moltres (#146) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0146
+
+Dratini (#147) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0147
+
+Dragonair (#148) — CHUNSOFT
+  Animations: Walk, Walk, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0148
+
+Dragonite (#149) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0149
+
+Mewtwo (#150) — CHUNSOFT, JFain
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0150
+
+Mew (#151) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0151
+
+Chikorita (#152) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0152
+
+Meganium (#154) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0154
+
+Cyndaquil (#155) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0155
+
+Typhlosion (#157) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0157
+
+Totodile (#158) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0158
+
+Feraligatr (#160) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0160
+
+Togepi (#175) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0175
+
+Mareep (#179) — CHUNSOFT, Emmuffin
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0179
+
+Ampharos (#181) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0181
+
+Marill (#183) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0183
+
+Espeon (#196) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0196
+
+Umbreon (#197) — CHUNSOFT, Emmuffin, JFain
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0197
+
+Misdreavus (#200) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0200
+
+Heracross (#214) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0214
+
+Sneasel (#215) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0215
+
+Teddiursa (#216) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0216
+
+Raikou (#243) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0243
+
+Entei (#244) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0244
+
+Suicune (#245) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0245
+
+Larvitar (#246) — CHUNSOFT, JFain
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0246
+
+Tyranitar (#248) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0248
+
+Lugia (#249) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0249
+
+Ho-Oh (#250) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0250
+
+Celebi (#251) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0251
+
+Treecko (#252) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0252
+
+Sceptile (#254) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0254
+
+Torchic (#255) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0255
+
+Blaziken (#257) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0257
+
+Mudkip (#258) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0258
+
+Swampert (#260) — CHUNSOFT, Emmuffin
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0260
+
+Ralts (#280) — CHUNSOFT, JFain
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0280
+
+Gardevoir (#282) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0282
+
+Sableye (#302) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0302
+
+Mawile (#303) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0303
+
+Flygon (#330) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0330
+
+Altaria (#334) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0334
+
+Absol (#359) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0359
+
+Salamence (#373) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0373
+
+Metagross (#376) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0376
+
+Latias (#380) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0380
+
+Latios (#381) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0381
+
+Kyogre (#382) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0382
+
+Groudon (#383) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0383
+
+Rayquaza (#384) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0384
+
+Jirachi (#385) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0385
+
+Turtwig (#387) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0387
+
+Torterra (#389) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0389
+
+Chimchar (#390) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0390
+
+Infernape (#392) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0392
+
+Piplup (#393) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0393
+
+Empoleon (#395) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0395
+
+Shinx (#403) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0403
+
+Drifloon (#425) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0425
+
+Garchomp (#445) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0445
+
+Riolu (#447) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0447
+
+Lucario (#448) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0448
+
+Togekiss (#468) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0468
+
+Leafeon (#470) — CHUNSOFT, baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0470
+
+Glaceon (#471) — CHUNSOFT, JFain
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0471
+
+Gallade (#475) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0475
+
+Rotom (#479) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0479
+
+Dialga (#483) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0483
+
+Palkia (#484) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0484
+
+Giratina (#487) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0487
+
+Darkrai (#491) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0491
+
+Shaymin (#492) — CHUNSOFT
+  Animations: Walk, Idle, Sleep
+  Source credit markers: Unspecified
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0492
+
+Arceus (#493) — Emboarger, JFain, baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, PMDCollab_2
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0493
+
+Victini (#494) — MonochromeKirby
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0494
+
+Snivy (#495) — G〜, NeroIntruder
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0495
+
+Serperior (#497) — NeroIntruder
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0497
+
+Tepig (#498) — Emboarger, NeroIntruder, NikolaP
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0498
+
+Emboar (#500) — Emboarger, NeroIntruder
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0500
+
+Oshawott (#501) — Emmuffin, ◥θ┴θ◤
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0501
+
+Samurott (#503) — Top_Kec
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0503
+
+Zorua (#570) — Emmuffin, baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0570
+
+Zoroark (#571) — baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, PMDCollab_2
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0571
+
+Litwick (#607) — Emmuffin
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0607
+
+Chandelure (#609) — baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0609
+
+Hydreigon (#635) — Top_Kec
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_2
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0635
+
+Volcarona (#637) — Emmuffin, Soulja, pi3.14, powercristal
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4, PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0637
+
+Reshiram (#643) — Top_Kec
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4, PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0643
+
+Zekrom (#644) — Top_Kec
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0644
+
+Kyurem (#646) — Emmuffin
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0646
+
+Chespin (#650) — Emmuffin, G〜
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4, PMDCollab_1, PMDCollab_2
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0650
+
+Chesnaught (#652) — Soulja
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0652
+
+Fennekin (#653) — Emmuffin, Smalusion
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0653
+
+Delphox (#655) — Emmuffin, Jhony-Rex
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0655
+
+Froakie (#656) — Emmuffin
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0656
+
+Greninja (#658) — Jhony-Rex, Soulja, ◥θ┴θ◤
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4, PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0658
+
+Aegislash (#681) — Top_Kec
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0681
+
+Sylveon (#700) — baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0700
+
+Goodra (#706) — Emmuffin
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0706
+
+Noivern (#715) — Soulja, Top_Kec
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0715
+
+Xerneas (#716) — baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0716
+
+Yveltal (#717) — Deleca7755, Top_Kec
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0717
+
+Zygarde (#718) — Deeshura, DeltaL, Emmuffin, Soulja
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0718
+
+Rowlet (#722) — Emmuffin, Reimu\_needs\_$$$
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0722
+
+Decidueye (#724) — Audino, Reimu\_needs\_$$$
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0724
+
+Litten (#725) — Top_Kec
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0725
+
+Incineroar (#727) — G〜, avalancheman
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, PMDCollab_2
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0727
+
+Popplio (#728) — JFain, ◥θ┴θ◤
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, PMDCollab_2
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0728
+
+Primarina (#730) — baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0730
+
+Rockruff (#744) — JFain, baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0744
+
+Lycanroc (#745) — Emmuffin, JFain, baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4, PMDCollab_1, PMDCollab_2
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0745
+
+Mimikyu (#778) — G〜, JFain, baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, PMDCollab_2
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0778
+
+Solgaleo (#791) — nataniel-sama
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0791
+
+Lunala (#792) — baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0792
+
+Necrozma (#800) — Jhony-Rex, Top_Kec
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0800
+
+Grookey (#810) — JFain, bwappi
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0810
+
+Rillaboom (#812) — baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0812
+
+Scorbunny (#813) — Emmuffin, NeroIntruder
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0813
+
+Cinderace (#815) — NeroIntruder
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0815
+
+Sobble (#816) — G〜, JFain, baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_1, PMDCollab_2
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0816
+
+Inteleon (#818) — TawnySoup
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_2
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0818
+
+Dragapult (#887) — Emmuffin
+  Animations: Walk, Idle, Sleep
+  Source credit markers: PMDCollab_2
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0887
+
+Zacian (#888) — baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0888
+
+Zamazenta (#889) — DeltaL, FerMrack
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0889
+
+Sprigatito (#906) — Emmuffin, baronessfaron
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4, PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0906
+
+Meowscarada (#908) — LazerBlitz
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0908
+
+Fuecoco (#909) — Caitemis, G〜, JFain
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4, PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0909
+
+Skeledirge (#911) — Soulja
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0911
+
+Quaxly (#912) — JFain, NickOnimura
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4, PMDCollab_1
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0912
+
+Quaquaval (#914) — Top_Kec
+  Animations: Walk, Idle, Sleep
+  Source credit markers: CC_BY-NC_4
+  https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892/sprite/0914
