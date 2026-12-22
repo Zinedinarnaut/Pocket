@@ -6,14 +6,17 @@ app="$PWD/dist/Pocket.app"
 id="com.zinedinarnaut.Pocket"
 case "$mode" in
     run|--debug|--logs|--telemetry|--verify|--self-test) ;;
-    *) echo "Usage: $0 [--debug|--logs|--telemetry|--verify|--self-test]" >&2; exit 2 ;;
+    --dmg)
+        command -v dmgbuild >/dev/null || { echo "Install dmgbuild to package Pocket." >&2; exit 1; }
+        ;;
+    *) echo "Usage: $0 [--debug|--logs|--telemetry|--verify|--self-test|--dmg]" >&2; exit 2 ;;
 esac
 
 # Only stop instances of this project, never unrelated apps named Pocket.
-if [[ "$mode" != --self-test ]]; then
-    pkill -f "^$app/Contents/MacOS/Pocket( |$)" >/dev/null 2>&1 || true
-else
+if [[ "$mode" = --self-test ]]; then
     id="$id.SelfCheck"
+elif [[ "$mode" != --dmg ]]; then
+    pkill -f "^$app/Contents/MacOS/Pocket( |$)" >/dev/null 2>&1 || true
 fi
 export SDKROOT="$(xcrun --sdk macosx --show-sdk-path)"
 sdk_version="$(xcrun --sdk macosx --show-sdk-version)"
@@ -56,6 +59,17 @@ cat > "$contents/Info.plist" <<PLIST
 </dict></plist>
 PLIST
 codesign --force --sign - "$build/Pocket.app"
+if [[ "$mode" = --dmg ]]; then
+    codesign --verify --strict "$build/Pocket.app"
+    version="$(plutil -extract CFBundleShortVersionString raw "$contents/Info.plist")"
+    arch="$(lipo -archs "$contents/MacOS/Pocket")"
+    filename="Pocket-$version-$arch.dmg"
+    dmgbuild -s script/dmg/settings.py -D app="$build/Pocket.app" Pocket "$build/$filename"
+    hdiutil verify -quiet "$build/$filename"
+    mv "$build/$filename" "dist/$filename"
+    (cd dist && shasum -a 256 "$filename" | tee "$filename.sha256")
+    exit 0
+fi
 if [[ "$mode" != --self-test ]]; then
     rm -rf "$app"
     mv "$build/Pocket.app" "$app"

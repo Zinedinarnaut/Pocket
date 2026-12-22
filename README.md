@@ -2,13 +2,44 @@
 
 Pocket is a Mac menu bar app that lets Pokémon wander around your desktop. When two get close, they stop to say hello.
 
-<p align="center">
-  <img src="Previews/Greeting.gif" width="784" alt="Zekrom and Reshiram walk up to each other and exchange hearts at sunset">
-</p>
+**[Download Pocket 1.4 for Mac](https://github.com/Zinedinarnaut/Pocket/releases/download/v1.4/Pocket-1.4-arm64.dmg)** · Apple silicon · macOS 27 or later
 
-## Build and run
+![Zekrom and Reshiram stop to greet each other on the desktop](Previews/Greeting.gif)
 
-You'll need macOS 27 or later, Xcode with Swift 6.4, and the Metal toolchain. The sprites for all 161 Pokémon are included, so Pocket works offline.
+## Install
+
+Open the DMG, drag **Pocket** into **Applications**, then open it from there. Look for the little ball in the menu bar. All 161 Pokémon are included and the app works offline.
+
+This build has an ad hoc signature and hasn't been notarized by Apple. macOS may block it on first launch. Read [Apple's guide to opening downloaded apps](https://support.apple.com/en-us/102445) before deciding whether to open it.
+
+## On the desktop
+
+Click the ball to open the [party controls](Previews/Controls.png). Use **+** to add up to six Pokémon, then choose **Roam all**. Drag one to park it somewhere and the others will keep moving.
+
+![Bulbasaur, Charmander and Squirtle taking separate routes across the desktop](Previews/Roaming.gif)
+
+Double-click a Pokémon to change its size or activity. Here, Eevee follows the pointer, Pikachu gets a pat and Snorlax sleeps through it.
+
+![Eevee follows the pointer as Pikachu reacts to a click and Snorlax naps](Previews/Activities.gif)
+
+- **Notch** puts one Pokémon beside the camera.
+- **Auto** follows each Pokémon's own two-day routine.
+- **Click through all Pokémon** lets you work in the windows underneath.
+
+If everyone stays still, check **Reduce Motion** in macOS Accessibility settings. It pauses roaming and greetings.
+
+<details>
+<summary>See the menu bar controls</summary>
+
+![Pocket's party controls open above Zekrom and Reshiram](Previews/Controls.png)
+
+[Full-size panel](Previews/Party.png)
+
+</details>
+
+## Build from source
+
+You'll need Xcode with Swift 6.4 and the Metal toolchain.
 
 ```sh
 git clone https://github.com/Zinedinarnaut/Pocket.git
@@ -16,24 +47,7 @@ cd Pocket
 ./script/build_and_run.sh
 ```
 
-The script builds and opens `dist/Pocket.app`. You can drag it into Applications after the first build.
-
-## On the desktop
-
-Click the ball in the menu bar to open the [party controls](Previews/Party.png). Use **+** to add a Pokémon, then **Roam all** to get everyone moving. You can have up to six at a time.
-
-| Mew and Jirachi roaming | Eevee, Pikachu and a sleeping Snorlax |
-|:---:|:---:|
-| ![Mew and Jirachi flying over a moonlit lake](Previews/Roaming.gif) | ![Pikachu reacts to a click while Eevee walks and Snorlax naps](Previews/Activities.gif) |
-
-- **Click** a Pokémon to pet it. **Double-click** to change its size or activity.
-- **Drag** one to park it somewhere. Pick **Roam** to get it moving again.
-- **Follow** keeps it near your pointer. **Notch** puts it beside the camera.
-- **Auto** lets each Pokémon follow its own two-day routine.
-
-To see a greeting, drag two awake Pokémon next to each other. They'll take turns hopping, then go back to what they were doing. You can turn greetings off in the gear menu.
-
-If a Pokémon gets in the way, turn on **Click through all Pokémon** in the gear menu. If everyone stays still, check **Reduce Motion** in macOS Accessibility settings. It pauses roaming and greetings.
+The script builds and opens `dist/Pocket.app`. To package a disk image instead, install `dmgbuild` and run `./script/build_and_run.sh --dmg`.
 
 ## Tests
 
@@ -46,6 +60,8 @@ The second command opens a hidden copy of Pocket with separate preferences. It c
 
 ## Credits
 
-The sprites, catalogue and daily routines come from CanvasWall. The [artwork credits](Resources/companion-credits.txt) list the artists and link to each Pokémon in [SpriteCollab](https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892).
+The sprites, catalogue and routines come from CanvasWall. The [artwork credits](Resources/companion-credits.txt) list the artists and link to each Pokémon in [SpriteCollab](https://github.com/PMDCollab/SpriteCollab/tree/9188edfeea6d651a226e4b1f44b66c31c0dbe892).
+
+The demos use Pocket's Metal renderer and staged movements on a sample desktop.
 
 Pocket is an unofficial, non-commercial fan project. Pokémon and the artwork belong to their respective owners.
