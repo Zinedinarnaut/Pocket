@@ -47,8 +47,8 @@ cat > "$contents/Info.plist" <<PLIST
 <key>CFBundleExecutable</key><string>Pocket</string>
 <key>CFBundleIconFile</key><string>Pocket.icns</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleVersion</key><string>5</string>
-<key>CFBundleShortVersionString</key><string>1.4</string>
+<key>CFBundleVersion</key><string>6</string>
+<key>CFBundleShortVersionString</key><string>1.5</string>
 <key>LSMinimumSystemVersion</key><string>$minimum</string>
 <key>DTPlatformName</key><string>macosx</string>
 <key>DTSDKName</key><string>macosx$sdk_version</string>

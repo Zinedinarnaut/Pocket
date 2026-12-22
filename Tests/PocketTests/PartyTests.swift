@@ -9,6 +9,19 @@ final class PartyTests: XCTestCase {
         return try XCTUnwrap(UserDefaults(suiteName: domain))
     }
 
+    @MainActor func testLockRoamingIsOptInAndIndependentOfParty() throws {
+        let defaults = try isolatedDefaults()
+        let state = PocketState(defaults: defaults)
+        XCTAssertFalse(state.lockScreenRoaming)
+        state.add(.gengar)
+        state.lockScreenRoaming = true
+        let restored = PocketState(defaults: defaults)
+        XCTAssertTrue(restored.lockScreenRoaming)
+        XCTAssertEqual(restored.members, state.members)
+        restored.lockScreenRoaming = false
+        XCTAssertFalse(PocketState(defaults: defaults).lockScreenRoaming)
+    }
+
     @MainActor func testUpgradeKeepsOneCompanionAndItsPosition() throws {
         let defaults = try isolatedDefaults()
         let old = Settings(species: .gengar, activity: .auto, placement: .follow, size: 129,

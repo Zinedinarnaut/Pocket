@@ -105,6 +105,9 @@ struct Controls: View {
                     Divider()
                     Toggle("Greet nearby Pokémon", isOn: $state.greetingsEnabled)
                     Toggle("Click through all Pokémon", isOn: $state.settings.clickThrough)
+                    if LockScreen.supportedOS {
+                        Toggle("Roam on Lock Screen (Experimental)", isOn: $state.lockScreenRoaming)
+                    }
                     Button("Reset \(state.selected.name)’s position") { state.resetPosition() }
                     Divider()
                     Button("Artwork & credits…") { state.showCredits() }

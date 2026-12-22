@@ -15,7 +15,7 @@ private final class FloatingPet: NSPanel {
 final class DesktopPet {
     private unowned let desktop: Desktop
     private let pet: FloatingPet
-    private let sheet: SpriteSheet
+    let sheet: SpriteSheet
     let sprite: SpriteView
     var species: PokemonCompanion { sheet.pokemon }
     private var state: PocketState { desktop.state }
@@ -67,6 +67,12 @@ final class DesktopPet {
 
     var position: CGPoint { current.position }
     var placement: Placement { config?.placement ?? .stay }
+    var lockMember: LockRoaming.Member? {
+        guard config?.shown == true, placement == .roam, resting == .walk,
+              let homeScreen, size > 0 else { return nil }
+        return .init(species: species, screen: homeScreen.frame, position: position, size: size)
+    }
+
     var neighbour: Spacing.Neighbour? {
         guard size > 0, placement != .notch else { return nil }
         return .init(foot: position, size: size)
@@ -80,6 +86,14 @@ final class DesktopPet {
         greeting = nil
         pet.orderOut(nil)
         pet.close()
+    }
+
+    func suspendInput() {
+        // A mouse-up might never arrive if the Mac locks during a drag.
+        mouseDown = nil
+        dragging = false
+        greeting = nil
+        pet.ignoresMouseEvents = true
     }
 
     private func screen(for point: CGPoint?) -> NSScreen? {

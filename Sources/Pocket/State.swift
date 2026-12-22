@@ -119,6 +119,9 @@ final class PocketState: ObservableObject {
     @Published var greetingsEnabled: Bool {
         didSet { defaults.set(greetingsEnabled, forKey: "greetingsEnabled") }
     }
+    @Published var lockScreenRoaming: Bool {
+        didSet { defaults.set(lockScreenRoaming, forKey: "lockScreenRoaming") }
+    }
     @Published var adding = false
     @Published var browsing = false {
         didSet { if !browsing && adding { adding = false } }
@@ -129,6 +132,7 @@ final class PocketState: ObservableObject {
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
         greetingsEnabled = defaults.object(forKey: "greetingsEnabled") as? Bool ?? true
+        lockScreenRoaming = defaults.bool(forKey: "lockScreenRoaming")
         let decoder = JSONDecoder()
         if let data = defaults.data(forKey: Party.key),
            let party = try? decoder.decode(Party.self, from: data), !party.members.isEmpty {

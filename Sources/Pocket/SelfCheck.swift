@@ -209,6 +209,47 @@ enum SelfCheck {
             desktop.pets.count == 5 && desktop.selected != nil && chosen.sprite.window?.isVisible != true &&
                 party.allSatisfy { $0 === chosen || $0.sprite.window?.isVisible == true }
         }
+        try require(!state.lockScreenRoaming, "lock roaming initially off")
+        desktop.simulateLock(true)
+        try require(desktop.lockScreen.count == 0, "no decorations before opting in")
+        let savedPositions = desktop.pets.map(\.position)
+        let savedParty = state.members
+        state.lockScreenRoaming = true
+        let lock: String
+        if reduced || !LockScreen.supportedOS {
+            try await Task.sleep(for: .milliseconds(125))
+            try require(desktop.lockScreen.count == 0, "no lock windows when roaming is unavailable")
+            lock = reduced ? "Lock roaming suppressed by Reduce Motion." : "Lock roaming disabled outside macOS 27."
+        } else {
+            let expected = Set(desktop.pets.filter { $0.placement == .roam }.map(\.species))
+            try require(expected.count == 4 && !expected.contains(dragged.species), "four active roamers")
+            try await waitFor("passive Metal panels for the roamers") {
+                Set(desktop.lockScreen.testFrames.keys) == expected
+            }
+            let starts = desktop.lockScreen.testFrames
+            try await waitFor("motion in the independent lock windows") {
+                let frames = desktop.lockScreen.testFrames
+                return Set(frames.keys) == expected && frames != starts
+            }
+            state.lockScreenRoaming = false
+            try await waitFor("remove lock windows on opt-out") { desktop.lockScreen.count == 0 }
+            state.lockScreenRoaming = true
+            try await waitFor("re-enter lock display") { desktop.lockScreen.testFrames.count == expected.count }
+            desktop.simulateDisplaySleep(true)
+            try require(desktop.lockScreen.count == 0, "no decorations while the display sleeps")
+            desktop.simulateDisplaySleep(false)
+            try await waitFor("restore after a locked wake") { desktop.lockScreen.testFrames.count == expected.count }
+            state.settings.shown = false
+            try await waitFor("hidden party removed from lock display") { desktop.lockScreen.count == 0 }
+            state.settings.shown = true
+            try await waitFor("restore visible party to lock display") { desktop.lockScreen.testFrames.count == expected.count }
+            lock = "Simulated lock passed with four passive Metal windows, movement, opt-out, sleep, wake, hide and unlock."
+        }
+        try require(savedParty == state.members && savedPositions == desktop.pets.map(\.position),
+                    "desktop party and positions unchanged during lock")
+        desktop.simulateLock(false)
+        try require(desktop.lockScreen.count == 0, "lock windows closed on unlock")
+        state.lockScreenRoaming = false
         if !reduced { try await checkGreeting(desktop: desktop, state: state) }
         desktop.setPreview(active: false)
         state.settings.shown = false
@@ -256,6 +297,7 @@ enum SelfCheck {
         \(renderer.device.name) rendered \(frames) poses across \(PokemonCompanion.allCases.count) Pokémon. Transparency and hit tests passed.
         Solo notch and picker passed. Six windows passed \(motion), selection, resizing, dragging, reactions, hide/show and removal checks.
         \(greeting)
+        \(lock)
 
         """
         try summary.write(to: directory.appendingPathComponent("render.txt"), atomically: true, encoding: .utf8)

@@ -54,6 +54,7 @@ final class PocketApp: NSObject, NSApplicationDelegate {
             state = PocketState(defaults: isTesting ? UserDefaults(suiteName: testDomain)! : .standard)
             desktop = try Desktop(renderer: renderer, state: state, testing: isTesting)
             desktop.showControls = { [weak self] in self?.show() }
+            if !isTesting { desktop.didLock = { [weak self] in self?.dismiss() } }
 
             let status = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
             statusItem = status
@@ -119,6 +120,7 @@ final class PocketApp: NSObject, NSApplicationDelegate {
     }
 
     private func show() {
+        guard !desktop.isLocked else { return }
         guard let screen = statusItem.button?.window?.screen ?? NSScreen.main else { return }
         let anchor = statusItem.button.flatMap { button in
             button.window?.convertToScreen(button.convert(button.bounds, to: nil))
@@ -168,6 +170,7 @@ final class PocketApp: NSObject, NSApplicationDelegate {
     }
 
     func applicationWillTerminate(_ notification: Notification) {
+        desktop?.lockScreen.stop()
         if isTesting {
             UserDefaults.standard.removePersistentDomain(forName: testDomain)
         } else {

@@ -12,6 +12,11 @@ final class Desktop {
     let renderer: MetalRenderer
     private(set) var pets: [DesktopPet] = []
     var showControls: () -> Void = {}
+    var didLock: () -> Void = {}
+    let lockScreen = LockScreen()
+    private(set) var isLocked = false
+    private var sessionActive = true
+    private var wakeTask: Task<Void, Never>?
 
     private var timer: Timer?
     private var subscriptions = Set<AnyCancellable>()
@@ -27,6 +32,7 @@ final class Desktop {
         self.state = state
         self.testing = testing
         preview = SpriteView(renderer: renderer, frame: CGRect(x: 0, y: 0, width: Theme.width, height: 220))
+        if !testing { readSession() }
         try sync()
         state.didPet = { [weak self] in self?.selected?.react() }
         state.resetPosition = { [weak self] in self?.selected?.reset() }
@@ -38,25 +44,106 @@ final class Desktop {
             .store(in: &subscriptions)
         state.$greetingsEnabled.dropFirst().removeDuplicates().sink { [weak self] _ in self?.scheduleSync() }
             .store(in: &subscriptions)
+        state.$lockScreenRoaming.dropFirst().removeDuplicates().sink { [weak self] _ in self?.scheduleSync() }
+            .store(in: &subscriptions)
         NotificationCenter.default.publisher(for: NSApplication.didChangeScreenParametersNotification)
             .sink { [weak self] _ in self?.scheduleSync() }.store(in: &subscriptions)
         let center = NSWorkspace.shared.notificationCenter
         center.publisher(for: NSWorkspace.screensDidSleepNotification).sink { [weak self] _ in
-            self?.suspended = true
-            self?.greetings = Greetings()
-            self?.refreshTimer()
+            self?.pauseForSleep()
         }.store(in: &subscriptions)
         center.publisher(for: NSWorkspace.screensDidWakeNotification).sink { [weak self] _ in
-            self?.suspended = false
-            self?.scheduleSync()
+            self?.resumeAfterWake()
         }.store(in: &subscriptions)
         center.publisher(for: NSWorkspace.accessibilityDisplayOptionsDidChangeNotification).sink { [weak self] _ in
             self?.reduced = NSWorkspace.shared.accessibilityDisplayShouldReduceMotion
             self?.scheduleSync()
         }.store(in: &subscriptions)
+        if !testing {
+            for name in ["com.apple.screenIsLocked", "com.apple.screenIsUnlocked"] {
+                DistributedNotificationCenter.default().publisher(for: Notification.Name(name))
+                    .receive(on: DispatchQueue.main)
+                    .sink { [weak self] _ in self?.sessionChanged() }.store(in: &subscriptions)
+            }
+            for name in [NSWorkspace.sessionDidResignActiveNotification, NSWorkspace.sessionDidBecomeActiveNotification] {
+                center.publisher(for: name).sink { [weak self] _ in self?.sessionChanged() }.store(in: &subscriptions)
+            }
+            // A missed unlock must resume the desktop even with a hidden
+            // party or no eligible roamers, when the render timer is stopped.
+            Timer.publish(every: 1.5, tolerance: 0.2, on: .main, in: .common).autoconnect()
+                .sink { [weak self] _ in
+                    guard let self, !suspended, isLocked || !sessionActive || state.lockScreenRoaming else { return }
+                    readSession()
+                }.store(in: &subscriptions)
+        }
     }
 
     var selected: DesktopPet? { pets.first { $0.species == state.selected } }
+
+    // Notifications can precede the change in the session dictionary.
+    private func sessionChanged() {
+        readSession()
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { [weak self] in self?.readSession() }
+    }
+
+    // Only decorate a confirmed lock of the active, logged-in console session.
+    private func readSession() {
+        guard !testing else { return }
+        let session = CGSessionCopyCurrentDictionary() as? [String: Any]
+        let active = session?[kCGSessionOnConsoleKey as String] as? Bool == true &&
+                     session?[kCGSessionLoginDoneKey as String] as? Bool == true
+        let locked = active && session?["CGSSessionScreenIsLocked"] as? Bool == true
+        setSession(active: active, locked: locked)
+    }
+
+    private func pauseForSleep() {
+        wakeTask?.cancel()
+        suspended = true
+        greetings = Greetings()
+        for pet in pets { pet.suspendInput() }
+        refreshTimer()
+    }
+
+    private func resumeAfterWake() {
+        wakeTask?.cancel()
+        // Give macOS time to restore the locked display before creating a
+        // fresh layer. A second sleep cancels this pending wake.
+        wakeTask = Task { [weak self] in
+            guard let self, !Task.isCancelled else { return }
+            readSession()
+            if isLocked && shouldDecorate {
+                try? await Task.sleep(for: .milliseconds(600))
+                guard !Task.isCancelled else { return }
+                readSession()
+            }
+            suspended = false
+            scheduleSync()
+        }
+    }
+
+    func simulateLock(_ locked: Bool) {
+        precondition(testing)
+        setSession(active: true, locked: locked)
+    }
+
+    func simulateDisplaySleep(_ sleeping: Bool) {
+        precondition(testing)
+        if sleeping { pauseForSleep() } else { resumeAfterWake() }
+    }
+
+    private func setSession(active: Bool, locked: Bool) {
+        guard active != sessionActive || locked != isLocked else { return }
+        sessionActive = active
+        isLocked = locked
+        greetings = Greetings()
+        lastTick = CACurrentMediaTime()
+        if !locked { lockScreen.stop() }
+        if locked || !active {
+            for pet in pets { pet.suspendInput() }
+            didLock()
+        }
+        refreshTimer()
+    }
 
     // Coalesce changes to the roster, selection and picker from the same action.
     private func scheduleSync() {
@@ -103,11 +190,16 @@ final class Desktop {
     // The SwiftUI preview can still be reattaching when the picker closes.
     // Keep ticking while the controls are open, even with a hidden party.
     private var drawsPreview: Bool { previewActive && !state.browsing }
+    private var shouldDecorate: Bool {
+        LockScreen.supportedOS && state.lockScreenRoaming && state.settings.shown &&
+            !reduced && pets.contains { $0.placement == .roam }
+    }
 
     func refreshTimer(drawNow: Bool = true) {
         timer?.invalidate()
         timer = nil
-        guard !suspended, state.settings.shown || drawsPreview else {
+        guard sessionActive, !suspended, isLocked ? shouldDecorate : (state.settings.shown || drawsPreview) else {
+            lockScreen.stop()
             greetings = Greetings()
             return
         }
@@ -121,6 +213,7 @@ final class Desktop {
     }
 
     private var desiredRate: Double {
+        if isLocked { return lockScreen.count > 0 ? 30 : 1 }
         let config = state.settings
         if reduced { return config.shown && !config.clickThrough ? 20 : 2 }
         if pets.contains(where: { $0.needsFastUpdates }) || (config.motion == .smooth && drawsPreview) { return 60 }
@@ -129,9 +222,18 @@ final class Desktop {
 
     func tick() {
         let now = CACurrentMediaTime()
+        guard sessionActive, !suspended else { return }
         let dt = now - lastTick
         lastTick = now
         let settings = state.settings
+        if isLocked {
+            guard shouldDecorate else { lockScreen.stop(); return }
+            for pet in pets { pet.refreshBehavior(at: now) }
+            lockScreen.update(now: now, pets: pets, renderer: renderer, motion: settings.motion,
+                              greetings: state.greetingsEnabled, testing: testing)
+            if let timer, abs(1 / timer.timeInterval - desiredRate) > 0.1 { refreshTimer(drawNow: false) }
+            return
+        }
         let track = settings.shown && (!settings.clickThrough || pets.contains { $0.placement == .follow })
         let pointer = track ? NSEvent.mouseLocation : .zero
         let showPreview = drawsPreview
